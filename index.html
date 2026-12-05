@@ -1,0 +1,75 @@
+<!doctype html>
+<!-- Research reviewed before design:
+  https://shreemusicacademy.com/classes/carnatic-vocal-class.html : Ambattur site groups training by Foundation, Intermediate, and Advanced; it addresses first-time learners and separates online/offline mode. This design exposes both decisions before any lesson enquiry.
+  https://svayamprakasaarts.com/about.php : Besant Nagar academy uses a trial lesson to adapt teaching and distinguishes vocal and instrumental paths. This concept focuses on voice and lets a learner see what one first session might cover.
+  https://carnatikala.com/home/?k_code=home : School site describes language choices, tailored pace and flexible timing. This design asks no details and makes language and practice expectations explicit.
+  Artwork, branding and sample timetable are original. Fictional portfolio concept, not a real school.
+-->
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<meta name="description" content="A fictional Chennai Carnatic vocal school with lesson paths and an interactive first-lesson preview.">
+<title>Varisai Room | Chennai Carnatic Vocal School Concept</title>
+<style>
+:root{color-scheme:light;--ink:#192d44;--blue:#142f4b;--bright:#e4eeef;--sheet:#f8fbf9;--green:#216454;--lite:#b5dccc;--rule:#becac9;--muted:#445c67}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--sheet);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}h1,h2,h3,p,figure{margin:0}h1,h2{line-height:1.035;letter-spacing:-.065em;font-family:'Arial Black',system-ui,sans-serif;font-weight:850}a{color:inherit;text-underline-offset:.23em}a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid #ab6000;outline-offset:4px}.skip{position:absolute;top:-20rem;left:1rem;z-index:8;background:var(--sheet);color:var(--ink);padding:.8rem}.skip:focus{top:1rem}.frame{width:min(100% - 3.25rem,70rem);margin-inline:auto}.mast{background:var(--blue);color:var(--sheet)}.mast .frame{min-height:4.65rem;display:flex;align-items:center;justify-content:space-between;gap:.65rem 2rem;flex-wrap:wrap;padding-block:.75rem}.brand{font-weight:750;text-decoration:none;font-size:1.25rem;letter-spacing:-.055em}.brand span{display:block;color:#bfdfd6;font-size:.72rem;font-weight:550;letter-spacing:.025em}.mast nav{display:flex;flex-wrap:wrap;gap:1rem;font-size:.9rem}.mast nav a{display:inline-flex;align-items:center;min-height:2.75rem}.hero{background:var(--blue);color:var(--sheet);padding-block:clamp(2.4rem,6vw,5rem);overflow:hidden}.hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:center;gap:clamp(1.7rem,4vw,4.8rem)}.hero h1{font-size:clamp(2.7rem,7.4vw,6.1rem);max-width:10.5ch}.kicker{font-size:.82rem;margin-bottom:1rem;color:#bfdfd6}.lede{max-width:40ch;margin-top:1.1rem;color:#e1eae9}.cta{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:.65rem .92rem;font:inherit;font-weight:bold;text-decoration:none;color:var(--blue);border:2px solid transparent;background:var(--lite);cursor:pointer}.cta:hover{background:#d1efe4}.hero .cta{margin-top:1.35rem}.art{position:relative;background:#1d4562;border-radius:50% 50% 42% 42% / 44% 44% 50% 50%;max-width:31rem;width:100%;justify-self:center}.art svg{display:block;width:100%;height:auto}.info{background:var(--bright);border-bottom:1px solid var(--rule)}.info .frame{display:flex;flex-wrap:wrap;gap:.8rem 2.5rem;padding-block:.85rem;color:#2d4c55;font-size:.85rem}.info strong{color:var(--blue);margin-right:.35rem}.section{padding-block:clamp(2.45rem,6vw,4.7rem)}.section h2{font-size:clamp(2.2rem,5.25vw,4rem)}.lesson-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(1.6rem,5vw,5.3rem)}.sub{margin-top:.65rem;color:var(--muted);max-width:40ch}.scores{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}.scores li{display:grid;grid-template-columns:3.3rem minmax(0,1fr);gap:.8rem;padding:.9rem 0;border-bottom:1px solid var(--rule)}.scores .note{font-family:Georgia,serif;font-size:1.2rem;color:var(--green);font-weight:bold}.scores h3{font-size:1rem;margin-bottom:.18rem}.scores p{font-size:.92rem;color:var(--muted)}.preview{background:var(--bright);border-block:1px solid var(--rule)}.preview .frame{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(1.6rem,5vw,5rem)}.picker{display:grid;gap:1.05rem;background:var(--sheet);border:1px solid var(--rule);padding:clamp(1rem,3.2vw,1.8rem)}.picker fieldset{padding:0;border:0;margin:0;min-width:0}.picker legend{font-weight:750;margin-bottom:.35rem}.choice{display:flex;align-items:center;gap:.55rem;padding:.28rem 0;min-height:2.55rem}.choice input{width:1.05rem;height:1.05rem;margin:0;accent-color:var(--green)}.picker .cta{background:var(--green);color:white;justify-self:start}.picker .cta:hover{background:#144c3f}.result{min-height:3.7rem;white-space:pre-line;border-top:1px solid var(--rule);padding-top:.7rem;color:var(--muted);font-size:.94rem}.foot{background:var(--blue);color:var(--sheet)}.foot .frame{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.3rem 2rem;padding-block:1rem;font-size:.84rem}.foot a{display:inline-flex;min-height:2.75rem;align-items:center}
+@media(max-width:48rem){.hero-grid,.lesson-grid,.preview .frame{grid-template-columns:1fr}.art{width:min(100%,25rem)}.hero h1{font-size:clamp(2.7rem,10vw,5rem)}}
+@media(max-width:32rem){.frame{width:calc(100% - 1.8rem)}.mast .frame{justify-content:flex-start;gap:.05rem 1rem}.mast nav{width:100%}.hero{padding-top:1.65rem}.info .frame{gap:.45rem 1rem}.scores li{grid-template-columns:2rem minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="frame"><a class="brand" href="#main">Varisai Room<span>Chennai vocal school concept</span></a><nav aria-label="Page"><a href="#lessons">Lesson path</a><a href="#preview">First lesson</a></nav></div></header>
+<main id="main" tabindex="-1">
+<section class="hero" aria-labelledby="heading"><div class="frame hero-grid">
+<div><p class="kicker">Carnatic vocal / Portfolio concept, not a real school</p><h1 id="heading">First, find your sa.</h1><p class="lede">Start with a note you can sit with. Then work through short patterns in pitch and tala before the first song.</p><a class="cta" href="#preview">Preview your first lesson</a></div>
+<figure class="art">
+<svg viewBox="0 0 480 450" role="img" aria-labelledby="art-title"><title id="art-title">A stylised tanpura with brass strings and notes drawn along its neck</title>
+<g fill="none" stroke="#66a69d" stroke-width="1.1" opacity=".65"><ellipse cx="235" cy="215" rx="173" ry="147" transform="rotate(-28 235 215)"/><ellipse cx="235" cy="215" rx="143" ry="121" transform="rotate(-28 235 215)"/><ellipse cx="235" cy="215" rx="113" ry="95" transform="rotate(-28 235 215)"/><path d="M60 265h360M73 294h334M93 323h291"/></g>
+<g transform="rotate(30 239 219)">
+<path d="M214 234c-47 18-77 44-77 76 0 37 30 68 84 71 50 2 83-24 86-64 3-34-26-67-61-81l-4-151h-23z" fill="#8f4734" stroke="#eecd9a" stroke-width="3"/>
+<path d="M221 243c-44 16-71 43-70 72 1 27 30 53 72 54 39 1 66-20 67-51 1-31-25-58-55-73z" fill="#ba7652" stroke="#e1af77" stroke-width="2"/>
+<path d="M215 58q11-27 25-8l16 19-8 33h-34z" fill="#a66c42" stroke="#f3cf8e" stroke-width="2"/>
+<path d="M214 75h-23m61 5h20m-21 19h17m-56-4h-18" stroke="#e6b67d" stroke-width="5" stroke-linecap="round"/>
+<g stroke="#fff0a5" stroke-width="1.2"><path d="M221 78l-8 239m14-239-7 239m12-239-5 239m11-239-4 239"/></g>
+<path d="M204 319h40l-7 11h-27z" fill="#e9c791"/><path d="M181 324q14 20 40 20t48-23" stroke="#f1cf93" stroke-width="2" fill="none"/>
+</g>
+<g fill="#b5dccc" font-family="Georgia,serif" font-size="20" font-style="italic"><text x="111" y="194">sa</text><text x="335" y="137">pa</text><text x="367" y="226">sa</text></g>
+<g fill="#f2d190"><circle cx="81" cy="229" r="4"/><circle cx="351" cy="110" r="3"/><circle cx="395" cy="250" r="3"/></g>
+</svg>
+</figure></div></section>
+<div class="info"><div class="frame"><span><strong>Sample location</strong> Chennai</span><span><strong>Teaching languages</strong> Tamil and English</span><span><strong>Formats</strong> Small group or online</span></div></div>
+<section class="section frame lesson-grid" id="lessons" aria-labelledby="path"><div><h2 id="path">What you’ll sing</h2><p class="sub">An outline for learning the basics, not a promise to progress by a fixed week.</p></div>
+<ol class="scores"><li><span class="note" aria-hidden="true">sa</span><div><h3>Start with pitch</h3><p>Match a steady pitch in a comfortable range. Sing a short pattern slowly enough to hear each note.</p></div></li>
+<li><span class="note" aria-hidden="true">ri</span><div><h3>Keep the beat</h3><p>Try sarali varisai and mark an even tala with your hand. Change speed only once the beat stays steady.</p></div></li>
+<li><span class="note" aria-hidden="true">ga</span><div><h3>Build toward a song</h3><p>Move to longer exercises, then an early geetham when the teacher feels you’re ready.</p></div></li></ol></section>
+<section class="section preview" id="preview" aria-labelledby="first"><div class="frame">
+<div><h2 id="first">Plan a first lesson</h2><p class="sub">Pick your starting point and see how the first 30 minutes could work. This is a preview, not a trial booking.</p></div>
+<form id="picker" class="picker">
+<fieldset><legend>Have you learnt Carnatic music before?</legend><label class="choice"><input type="radio" name="level" value="new" checked> No, I’m starting from scratch</label><label class="choice"><input type="radio" name="level" value="returning"> Yes, I’m returning after a break</label></fieldset>
+<fieldset><legend>Where would you learn?</legend><label class="choice"><input type="radio" name="mode" value="room" checked> In a small Chennai class</label><label class="choice"><input type="radio" name="mode" value="online"> Online from home</label></fieldset>
+<button class="cta" id="show" type="button">Show the 30-minute plan</button>
+<output id="plan" class="result" role="status" aria-live="polite">Your sample plan will appear here. No information is sent or stored.</output>
+<noscript><p>With JavaScript off, see the lesson path above for a sample outline.</p></noscript>
+</form></div></section>
+</main>
+<footer class="foot"><div class="frame"><span>Varisai Room / an original website concept by Kaleeswaran V</span><a href="https://vk64.vercel.app/work">Back to the portfolio</a></div></footer>
+<script>
+(() => {
+ const form=document.getElementById('picker');
+ const plans={
+  new:'10 min: find a comfortable pitch. 10 min: match a few short note patterns. 10 min: keep an even beat while singing one exercise.',
+  returning:'10 min: check your range and recall a familiar pattern. 10 min: sing an exercise you remember. 10 min: set a starting tempo and a short home practice plan.'
+ };
+ const modes={room:'Bring a notebook. The teacher demonstrates each pattern before the group tries it.',online:'Use a quiet room. Keep headphones handy if your speaker makes the pitch hard to hear.'};
+ const show=()=>{
+  const picks=new FormData(form);
+  document.getElementById('plan').textContent=[plans[picks.get('level')],modes[picks.get('mode')],'No lesson was booked.'].join('\n');
+ };
+ document.getElementById('show').addEventListener('click',show);
+ form.addEventListener('submit',e=>{e.preventDefault();show();});
+})();
+</script>
+</body></html>
